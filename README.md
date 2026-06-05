@@ -136,7 +136,12 @@ npm start
 
 The app will open at `http://localhost:3000`
 
-## 🧠 Key Components Explained
+## QA and Defect Tracking
+- Utilizes GitHub Issues for structured defect reporting with templates including Steps to Reproduce, Expected Result, Actual Result, and Severity.
+- Supports GitHub Projects Kanban workflow for QA: To Do, In Progress, Testing, Done.
+- Includes mobile-first Cypress responsiveness testing under `frontend/cypress/e2e/mobile-responsiveness.cy.js`.
+
+## Key Components Explained
 
 ### Django Models
 
